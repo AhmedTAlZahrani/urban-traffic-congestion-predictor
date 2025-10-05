@@ -1,0 +1,35 @@
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs & temporary files
+logs/
+*.log
+
+# Environment
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS system files
+.DS_Store
+Thumbs.db
+
+# Large data files (exceed GitHub limits)
+data/raw/traffic.csv
+data/raw/METR-LA.csv
+data/raw/weather.csv
+data/interim/
+data/processed/features.csv
+data/processed/test_split.joblib
+data/node_values.npy
+data/METR-LA.zip
+data/raw/data/
+data/adj_mat.npy
+models/artifacts/
