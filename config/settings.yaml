@@ -1,0 +1,30 @@
+﻿paths:
+  raw_dir: "data/raw"
+  interim_dir: "data/interim"
+  processed_dir: "data/processed"
+  model_dir: "models/artifacts"
+  metrics_dir: "models/metrics"
+
+data:
+  time_col: "timestamp"
+  segment_col: "segment_id"
+  target_speed_col: "speed_kph"
+  horizon_minutes: 15
+
+features:
+  lag_minutes: [5, 10, 15, 30, 60]
+  rolling_windows: [3, 6, 12]
+  weather_cols: ["temp_c", "rain_mm", "wind_kph"]
+  calendar_features: true
+
+model:
+  seed: 42
+  test_size: 0.2
+  val_size: 0.1
+  n_estimators: 400
+  max_depth: 6
+  learning_rate: 0.07
+
+serve:
+  host: "0.0.0.0"
+  port: 8000
